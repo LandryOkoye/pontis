@@ -6,16 +6,7 @@ Pontis lets a holder convert one issuer's token into another issuer's token for 
 
 > **Testnet and synthetic assets only.** Every asset, issuer, custodian, price and reserve figure in this repository is fictional. Nothing is backed, custodied, verified or redeemable.
 
-| Item           | Value                                                |
-| -------------- | ---------------------------------------------------- |
-| Hackathon      | Built at NEAR HACKATHON (1 to 14 November 2026)      |
-| Tracks         | Unstoppable DeFi                                     |
-| Demo post (X)  | `<FILL_IN: https://x.com/.../status/...>`            |
-| Demo video     | `<FILL_IN: video URL>`                               |
-| Hosted web app | `<FILL_IN: URL, or "none: run locally, see Try it">` |
-| Network        | NEAR Testnet                                         |
-| Core contract  | `pontis-core.pontis.testnet`                         |
-| License        | MIT                                                  |
+
 
 ## Contents
 
@@ -29,7 +20,6 @@ Pontis lets a holder convert one issuer's token into another issuer's token for 
 8. [Architecture](#architecture)
 9. [Where Pontis is weak](#where-pontis-is-weak)
 10. [What comes next](#what-comes-next)
-11. [Hackathon disclosures](#hackathon-disclosures)
 12. [Repository layout](#repository-layout)
 13. [Development](#development)
 14. [Documentation](#documentation)
@@ -362,18 +352,6 @@ More detail: [`docs/architecture/overview.md`](docs/architecture/overview.md), t
 4. Third-party attesters for reserves and evidence, replacing the development keys.
 5. Liquidity from more than one provider, with inventory rebalancing.
 
-## Hackathon disclosures
-
-Written to match the NEAR HACKATHON rules.
-
-- **Built in the window.** The first commit is dated 7 November 2026. There is no code from before the announcement on 19 October 2026 and no earlier version of this product on another chain.
-- **Tracks.** Unstoppable DeFi. This is one submission.
-- **Other submissions by the same person.** `<FILL_IN: name and link of the other project, or "None">`.
-- **Testnet.** The NEAR contracts run on Testnet. NEAR Intents has no testnet; its verified live quote was a dry read from the production API. No deposit was submitted.
-- **AI-written code.** Much of this repository was written with AI coding agents (Claude Code `<FILL_IN: and any others, or delete this placeholder>`), directed and reviewed by the team.
-- **Templates and earlier code.** No template, boilerplate repository or pre-hackathon library of our own was used. The third-party libraries are listed below.
-- **Secrets.** No keys are committed. Every key is read from an environment variable; the `.env.example` files show the names.
-- **License.** MIT, see [`LICENSE`](LICENSE).
 
 ### Third-party libraries
 
